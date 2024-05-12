@@ -1,0 +1,22 @@
+<dsm-card>
+  <div class="form-container">
+    <form [formGroup]="form" (ngSubmit)="onsubmit(model)">
+      <formly-form [model]="model" [fields]="fields" [options]="options" [form]="form">
+        <!-- <ng-template formlyTemplate let-field>
+          <div>
+            <formly-field *ngFor="let f of field.fieldGroup" [field]="f"></formly-field>
+          </div>
+        </ng-template> -->
+        <div class="btn">
+          <dsm-button type="submit" color="primary" size="medium" (handleClick)="onsubmit(model)">Submit
+          </dsm-button>
+        </div>
+      </formly-form>
+    </form>
+  </div>
+
+  <!-- <dsm-grid>
+    <div style="grid-column: 6 span;">1</div>
+    <div style="grid-column: 6 span;">2</div>
+  </dsm-grid> -->
+</dsm-card>

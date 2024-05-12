@@ -1,0 +1,13 @@
+.form-container{
+    padding: 15px;
+}
+
+.btn{
+    margin-top: 1rem;
+}
+
+.form-group-wrapper{ 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 10px;
+}

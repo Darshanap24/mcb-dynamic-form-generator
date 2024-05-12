@@ -1,0 +1,42 @@
+.input-wrapper {
+  font-family: "Arial";
+  max-width: 350px;
+
+  label {
+    display: block;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    margin-bottom: 8px;
+    width: 100%;
+  }
+
+  input {
+    display: block;
+    font-size: 14px;
+    line-height: 18px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    border: 1px solid #dfdfdf;
+    padding: 5px 10px;
+    width: -webkit-fill-available;
+  }
+
+  input:focus {
+    outline: 1px solid #888;
+  }
+
+  .error-message {
+    color: red;
+    font-family: "Arial";
+    text-align: right;
+    font-size: 11px;
+    line-height: 14px;
+    background: #f4f1e2;
+    padding: 5px;
+  }
+
+  .form-group{
+    margin-bottom: 10px;
+  }
+}

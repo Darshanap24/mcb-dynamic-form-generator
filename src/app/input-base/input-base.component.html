@@ -1,0 +1,31 @@
+<div class="input-wrapper">
+  <div class="form-group">
+    <dsm-input label="{{to.label}}" placeholder="{{to.placeholder}}" [formlyAttributes]="field" [showInfoIcon]="false"
+      [control]="formControl" position="end" *ngIf="to.type === 'text'">
+    </dsm-input>
+
+    <dsm-input label="{{to.label}}" placeholder="{{to.placeholder}}" [formlyAttributes]="field" [showInfoIcon]="false"
+      [control]="formControl" *ngIf="to.type === 'email'">
+    </dsm-input>
+
+    <dsm-input type="number" label="{{to.label}}" placeholder="{{to.placeholder}}" [formlyAttributes]="field"
+      [showInfoIcon]="false" [control]="formControl" *ngIf="to.type === 'number'">
+    </dsm-input>
+
+    <dsm-password label="{{to.label}}" placeholder="{{to.placeholder}}" [control]="formControl"
+      *ngIf="to.type === 'password'"></dsm-password>
+
+    <dsm-dropdown label="{{to.label}}" placeholder="{{to.placeholder}}" [control]="formControl"
+      *ngIf="field.type === 'select'" [Items]="$any(to.options)" [formlyAttributes]="field"></dsm-dropdown>
+
+    <dsm-datepicker label="{{to.label}}" placeholder="{{to.label}}" [control]="formControl" [formlyAttributes]="field"
+      *ngIf="to.type === 'date'">
+    </dsm-datepicker>
+
+    <div *ngIf="field.type === 'radio'">
+      <dsm-typography variant="body2" color="black">Gender</dsm-typography>
+      <dsm-radio-button [options]="$any(to.options)" radio="radio" [control]="formControl" name="{{to.label}}"
+        [formlyAttributes]="field"></dsm-radio-button>
+    </div>
+  </div>
+</div>
